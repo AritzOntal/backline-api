@@ -1,8 +1,10 @@
-import { guitarStatus } from "../types/guitar"
+import { GuitarStatus } from "./GuitarStatus"
+import { GuitarYear } from "./GuitarYear"
 
 export class Guitar {
-    private constructor (
-        readonly id: number, year: number, status: guitarStatus
-    ){}
-
+    constructor(
+        readonly id: number,
+        readonly year: GuitarYear,
+        private status: GuitarStatus
+    ) { }
 }
