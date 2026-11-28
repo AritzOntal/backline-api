@@ -6,6 +6,6 @@ describe("GuitarYear", () => {
     });
 
     it("Acepta guitarra con antiguedad correcta", () => {
-        expect(() => GuitarYear.create(2000)).not
+        expect(() => GuitarYear.create(2000)).not.toThrow
     });
 });
