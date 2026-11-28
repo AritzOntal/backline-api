@@ -1,11 +1,26 @@
 import { GuitarYear } from "../../../src/guitars/domain/GuitarYear"
+import { GuitarCondition } from "../../../src/guitars/domain/GuitarStatus"
+
 
 describe("GuitarYear", () => {
-    it("Lanza error al meter guitarra muy antigua", () => {
-        expect(() =>  GuitarYear.create(1920)).toThrow();
+    it("Acepta guitarra con antiguedad correcta", () => {
+        expect(() => GuitarYear.create(1960)).not.toThrow
     });
 
-    it("Acepta guitarra con antiguedad correcta", () => {
-        expect(() => GuitarYear.create(2000)).not.toThrow
+    it("Lanza error al meter guitarra antiguedad incorrecta", () => {
+        expect(() => GuitarYear.create(1920)).toThrow();
     });
+
+});
+
+describe("GuitarStatus", () => {
+    it("Acepta al meter un estado correcto", () => {
+        expect(() => GuitarCondition.create("good")).not.toThrow;
+    });
+
+    it("Lanza error al meter estado incorrecto", () => {
+        expect(() => GuitarCondition.create("Incorrecto")).toThrow();
+
+    });
+
 });
