@@ -4,9 +4,9 @@
   "scripts": {
     "unit-test": "jest src/test/unit",
     "integration-test": "mocha backend/src/test/integration --exit",
-    "start": "node backend/src/app.js --config config.local.yaml",
+    "start": "tsx backend/src/app.js --config config.local.yaml",
     "test": "jest",
-    "start-dev": "node backend/src/app.js --config config.local.yaml"
+    "start-dev": "tsx backend/src/app.js --config config.local.yaml"
   },
   "repository": {
     "type": "git",
@@ -29,8 +29,10 @@
     "yargs": "17.7.2"
   },
   "devDependencies": {
-    "@types/express": "^5.0.6",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.25",
     "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.11",
     "chai": "^4.4.1",
     "chai-http": "4.4.0",
     "jest": "^29.7.0",
@@ -38,6 +40,7 @@
     "sinon": "^20.0.0",
     "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",
+    "tsx": "^4.23.15",
     "typescript": "^6.0.3"
   }
 }
