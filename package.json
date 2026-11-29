@@ -29,6 +29,7 @@
     "yargs": "17.7.2"
   },
   "devDependencies": {
+    "@types/express": "^5.0.6",
     "@types/jest": "^30.0.0",
     "chai": "^4.4.1",
     "chai-http": "4.4.0",

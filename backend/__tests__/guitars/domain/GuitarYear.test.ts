@@ -1,5 +1,5 @@
 import { GuitarYear } from "../../../src/guitars/domain/GuitarYear"
-import { GuitarCondition } from "../../../src/guitars/domain/GuitarStatus"
+import { GuitarCondition } from "../../../src/guitars/domain/GuitarCondition"
 
 
 describe("GuitarYear", () => {
