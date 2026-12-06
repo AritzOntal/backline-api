@@ -13,8 +13,12 @@ export class InMemoryGuitarRepository implements GuitarRepository {
         }
         return guitar;
     }
-
+    
     async save(newGuitar: Guitar): Promise<void> {
         this.guitars.push(newGuitar)
+    }
+
+    async getGuitars(): Promise<Guitar[]> {
+        return this.guitars;
     }
 }
