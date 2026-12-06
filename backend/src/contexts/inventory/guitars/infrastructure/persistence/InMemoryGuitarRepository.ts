@@ -1,5 +1,5 @@
-import { GuitarRepository } from "../domain/GuitarRepository";
-import { Guitar } from "../domain/Guitar";
+import { GuitarRepository } from "../../domain/GuitarRepository";
+import { Guitar } from "../../domain/Guitar";
 
 
 export class InMemoryGuitarRepository implements GuitarRepository {
@@ -13,7 +13,7 @@ export class InMemoryGuitarRepository implements GuitarRepository {
         }
         return guitar;
     }
-    
+
     async save(newGuitar: Guitar): Promise<void> {
         this.guitars.push(newGuitar)
     }

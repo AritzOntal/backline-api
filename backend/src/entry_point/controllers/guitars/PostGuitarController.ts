@@ -1,4 +1,4 @@
-import { CreateGuitar } from "../application/CreateGuitar";
+import { CreateGuitar } from "../../../contexts/inventory/guitars/application/create/CreateGuitar";
 import type { Request, Response } from "express";
 
 
