@@ -21,4 +21,8 @@ export class InMemoryGuitarRepository implements GuitarRepository {
     async getGuitars(): Promise<Guitar[]> {
         return this.guitars;
     }
+
+    async getAll(): Promise<Guitar[]> {
+        return this.guitars;
+    }
 }

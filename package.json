@@ -4,9 +4,9 @@
   "scripts": {
     "unit-test": "jest src/test/unit",
     "integration-test": "mocha backend/src/test/integration --exit",
-    "start": "tsx backend/src/app.js --config config.local.yaml",
     "test": "jest",
-    "start-dev": "tsx backend/src/app.js --config config.local.yaml"
+    "start": "tsx backend/src/apps/backline/app.ts --config config.local.yaml",
+    "start-dev": "tsx backend/src/apps/backline/app.ts --config config.local.yaml"
   },
   "repository": {
     "type": "git",
