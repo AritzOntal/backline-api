@@ -1,11 +1,11 @@
-import { GuitarYear } from "../../../src/guitars/domain/GuitarYear"
-import { GuitarCondition } from "../../../src/guitars/domain/GuitarCondition"
+import { GuitarYear } from "../../../src/contexts/inventory/guitars/domain/GuitarYear"
+import { GuitarCondition } from "../../../src/contexts/inventory/guitars/domain/GuitarCondition"
 
 
 describe("GuitarYear", () => {
     it("Acepta guitarra con antiguedad correcta", () => {
         expect(() => GuitarYear.create(1960)).not.toThrow
-    });w
+    });
 
     it("Lanza error al meter guitarra antiguedad incorrecta", () => {
         expect(() => GuitarYear.create(1920)).toThrow();
