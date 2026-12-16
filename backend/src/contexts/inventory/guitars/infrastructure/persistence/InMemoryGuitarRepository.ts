@@ -4,7 +4,9 @@ import { Guitar } from "../../domain/Guitar";
 
 export class InMemoryGuitarRepository implements GuitarRepository {
     //ARRAY VACIO DE GUITARRAS
-    private guitars: Guitar[] = [];
+    private guitars: Guitar[] = [
+        Guitar.create(1, 1959, "good")
+    ];
 
     async findById(id: number): Promise<Guitar | null> {
         const guitar = this.guitars.find(guitar => guitar.id === id)
@@ -25,4 +27,5 @@ export class InMemoryGuitarRepository implements GuitarRepository {
     async getAll(): Promise<Guitar[]> {
         return this.guitars;
     }
+
 }

@@ -14,6 +14,5 @@ export class GuitarFinder {
 
         return guitar;
     }
-
 }
 

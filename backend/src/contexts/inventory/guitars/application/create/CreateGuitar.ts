@@ -1,18 +1,20 @@
-import type { GuitarPrimitives } from "../../domain/Guitar";
 import { GuitarRepository } from "../../domain/GuitarRepository";
 import { Guitar } from "../../domain/Guitar";
-
+import { GuitarFinder } from "../../domain/GuitarFinder"
 
 export class CreateGuitar {
 
     constructor(private readonly repository: GuitarRepository) { }
 
     async execute(id: number, year: number, condition: string): Promise<void> {
-        const existingGuitar = await this.repository.findById(id)
+        const guitarFinder = new GuitarFinder(this.repository);
+        const existing = await guitarFinder.find(id)
 
-        if (!existingGuitar) {
-            const guitar = Guitar.create(id, year, condition)
-            await this.repository.save(guitar)
+        if (existing) {
+            throw Error("La guitarra ya existe")
         }
+        
+        const guitar = Guitar.create(id, year, condition)
+            await this.repository.save(guitar)
     }
 }
