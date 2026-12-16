@@ -20,19 +20,4 @@ export class Guitar {
 
         return new Guitar(id, guitarYear, guitarCondition);
     }
-
-    static fromPrimitives(id: number, year: number, condition: string): Guitar {
-        const guitarYear = GuitarYear.create(year);
-        const guitarCondition = GuitarCondition.create(condition);
-
-        return new Guitar(id, guitarYear, guitarCondition);
-    }
-
-    toPrimitives(): GuitarPrimitives {
-        return {
-            id: this.id,
-            year: this.year.value,
-            condition: this.condition.value,
-        }
-    }
 }  
