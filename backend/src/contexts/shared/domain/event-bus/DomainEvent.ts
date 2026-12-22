@@ -1,6 +1,7 @@
 export abstract class DomainEvent {
     readonly eventId: string;
     readonly occurredOn: Date;
+    //NO READONLY PORQUE SE PUEDE ALTERAR SEGUN LOS INTENTOS QUE VENGAN
     attempts: number;
 
     constructor(
@@ -15,4 +16,8 @@ export abstract class DomainEvent {
         this.occurredOn = occurredOn ?? new Date();
         this.attempts = attempts ?? 0;
     }
+
+    //
+    abstract toPrimitives(): Record<string, unknown>;
+
 }
